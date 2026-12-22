@@ -1,0 +1,25 @@
+{
+    "name": "MA.Providers.Singletons",
+    "rootNamespace": "MA.Providers.Singletons",
+    "references": [
+        "MA.Providers",
+        "MA.Singletons"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "MA_SINGLETONS"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.marcinandrzejewski.singletons",
+            "expression": "",
+            "define": "MA_SINGLETONS"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,25 @@
+{
+    "name": "MA.Providers.ServiceLocators",
+    "rootNamespace": "MA.Providers.ServiceLocators",
+    "references": [
+        "MA.Providers",
+        "MA.ServiceLocators"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "MA_SERVICE_LOCATORS"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.marcinandrzejewski.servicelocators",
+            "expression": "",
+            "define": "MA_SERVICE_LOCATORS"
+        }
+    ],
+    "noEngineReferences": false
+}
