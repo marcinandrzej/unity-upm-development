@@ -1,0 +1,23 @@
+{
+    "name": "MA.ServiceLocators.Singletons",
+    "rootNamespace": "MA.ServiceLocators.Singletons",
+    "references": [
+        "MA.ServiceLocators",
+        "MA.Singletons"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.marcinandrzejewski.singletons",
+            "expression": "",
+            "define": "MA_SINGLETONS"
+        }
+    ],
+    "noEngineReferences": false
+}

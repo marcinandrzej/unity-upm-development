@@ -1,0 +1,14 @@
+{
+    "name": "MA.ServiceLocators",
+    "rootNamespace": "MA.ServiceLocators",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
