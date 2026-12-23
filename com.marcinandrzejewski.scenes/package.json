@@ -1,0 +1,12 @@
+{
+    "name": "com.marcinandrzejewski.scenes",
+    "displayName": "Scenes",
+    "version": "1.0.0",
+    "unity": "6000.7",
+    "unityRelease": "0f1",
+    "description": "A lightweight, generic scene management framework.",
+    "author": {
+        "name": "Marcin Andrzejewski"
+    },
+    "hideInEditor": false
+}
