@@ -1,0 +1,24 @@
+{
+    "name": "MA.Saves",
+    "rootNamespace": "MA.Saves",
+    "references": [
+        "MA.Serialization"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "MA_SERIALIZATION"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.marcinandrzejewski.serialization",
+            "expression": "",
+            "define": "MA_SERIALIZATION"
+        }
+    ],
+    "noEngineReferences": false
+}
