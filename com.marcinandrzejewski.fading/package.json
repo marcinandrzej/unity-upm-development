@@ -1,0 +1,10 @@
+{
+    "name": "com.marcinandrzejewski.fading",
+    "displayName": "Fading",
+    "version": "1.0.0",
+    "unity": "6000.7",
+    "unityRelease": "0f1",
+    "description": "Fade manager supporting multiple channels, listeners and time modes.",
+    "author": { "name": "Marcin Andrzejewski" },
+    "hideInEditor": false
+}

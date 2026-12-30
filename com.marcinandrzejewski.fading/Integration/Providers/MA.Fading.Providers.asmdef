@@ -1,0 +1,25 @@
+{
+    "name": "MA.Fading.Providers",
+    "rootNamespace": "MA.Fading.Providers",
+    "references": [
+        "MA.Fading",
+        "MA.Providers"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "MA_PROVIDERS"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.marcinandrzejewski.providers",
+            "expression": "",
+            "define": "MA_PROVIDERS"
+        }
+    ],
+    "noEngineReferences": false
+}
